@@ -18,3 +18,11 @@ This is to set the commands that when ran by a party leader, are also ran by the
 To add more commands copy and paste the following and replace the /command with the command to be executed
 
     - /command
+
+If you still don't understand here is an example:
+
+Bulk is a party leader
+He has XFuryMCPE in his party with him
+Bulk does /spawn and is teleported to spawn
+XFuryMCPE is also teleported to spawn but he didn't run the command
+
