@@ -15,4 +15,4 @@ This is to set the commands that when ran by a party leader, are also ran by the
 
 To add more commands copy and paste the following and replace the /command with the command to be executed
 
-    - /command
+- /command
