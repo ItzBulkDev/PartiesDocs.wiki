@@ -1,4 +1,4 @@
-**### Parties Plugin Documentation**
+### Parties Plugin Documentation
 
 * $this->inParty($player) - Detects if player is in a party and returns true/false
 * $this->isPartyLeader($player) - Detects if player is party leader and returns true/false
