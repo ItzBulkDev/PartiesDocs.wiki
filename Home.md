@@ -8,6 +8,8 @@
 * $this->invitePlayer($p1, $p2) - Sends and invite from $p1 to $p2
 * $this->kickPlayer($p1, $p2) - Kicks $p2 from $p1's party
 * $this->acceptedParty($p1, $p2) - After $p1 accepts $p2's party request
+* $this->partyCount($p) - Counts all players in $p's party
+* $this->getPartyMembers($p) - Returns an array of each player in $p's party
 
 
 ### How to get all players in a player's party
